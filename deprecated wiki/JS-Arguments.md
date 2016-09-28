@@ -58,7 +58,7 @@ So, what other method is available to convert _arguments_ to an array? I recomme
 ```javascript
 var args = []; // Empty array, at first.
 for (var i = 0; i < arguments.length; i++) {
-    args.push(arguments[i])
+    args.push(arguments[i]);
 } // Now 'args' is an array that holds your arguments.
 ```
 
